@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --brand-navy: #071629;
+    --brand-gold: #D4AF63;
+    --brand-gold-dark: #8A661E;
+    --brand-charcoal: #172333;
+    font-size: 16px;
+  }
+
+  html.text-boosted {
+    font-size: 18px;
+  }
+
+  body {
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    line-height: 1.65;
+    color: #172333;
+    background-color: #ffffff;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+
+  /* High-visibility keyboard & accessibility focus rings */
+  a:focus-visible,
+  button:focus-visible {
+    outline: 3px solid #D4AF63;
+    outline-offset: 3px;
+  }
+}
+
+/* Subtle architectural dot/grid background for dark hero sections */
+.bg-tech-grid {
+  background-image:
+    linear-gradient(to right, rgba(212, 175, 99, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(212, 175, 99, 0.08) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
